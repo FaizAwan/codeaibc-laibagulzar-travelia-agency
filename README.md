@@ -1,2 +1,5 @@
-# codeaibc-laibagulzar-travelia-agency
-travelia-agency by laiba gulzar
+# travelia-agency
+
+Built by **laiba gulzar** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/laibagulzar/travelia-agency/
